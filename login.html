@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#084D6B">
+<title>دخول العاملين · Moto Academy</title>
+<meta name="description" content="نموذج دخول متحرك الحالات — معاينة">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="preview-bar" role="note">نسخة معاينة للتصميم — ليست الموقع الرسمي</div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">MA</span>
+      <span class="brand-txt"><b>Moto Academy</b><span>أكاديمية مستشفى سيدي غازي</span></span>
+    </a>
+    <nav class="top-nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="amr-train.html">البرامج</a><a href="library.html">المكتبة</a><a href="hand-hygiene.html">الأدوات</a><a href="verify.html">التحقق</a></nav>
+    <div class="top-actions">
+      <div class="bell" data-unread="true" data-ring="false">
+        <button class="icon-btn" type="button" aria-label="الإشعارات" aria-expanded="false"><svg viewBox="0 0 24 24" class="" aria-hidden="true"><path d="M18 9a6 6 0 1 0-12 0c0 5-2 6-2 6h16s-2-1-2-6"/><path d="M10.5 20a2 2 0 0 0 3 0"/></svg><span class="badge">2</span></button>
+        <div class="sheet" data-open="false" role="dialog" aria-label="الإشعارات">
+          <h4>إشعارات المعاينة</h4>
+          <ul>
+            <li><span class="dot"></span><span><span class="t">تم اعتماد مسار مكافحة العدوى</span><span class="m">قبل ٣ ساعات · إدارة التدريب</span></span></li>
+            <li><span class="dot"></span><span><span class="t">شهادة جديدة جاهزة للتحقق</span><span class="m">أمس · لجنة مكافحة العدوى</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <a class="icon-btn" href="login.html" aria-label="دخول العاملين"><svg viewBox="0 0 24 24" class="" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section style="padding-block:34px 48px">
+  <div class="wrap">
+    <div class="flow" data-mode="login">
+      <div class="flow-head">
+        <h1 data-flow-title>دخول العاملين</h1>
+        <p>برقم البصمة وكلمة المرور بعد تأكيد البريد.</p>
+      </div>
+      <form novalidate>
+        <div class="field only-register"><label for="nid">الرقم القومي</label><input id="nid" name="nid" inputmode="numeric" autocomplete="off" placeholder="١٤ رقمًا"><div class="err">أدخل الرقم القومي كاملًا.</div></div>
+        <div class="field only-register"><label for="dept">القسم</label><input id="dept" name="dept" autocomplete="off" placeholder="مثال: العناية المركزة"><div class="err">اكتب اسم قسمك.</div></div>
+        <div class="field"><label for="fp">رقم البصمة</label><input id="fp" name="fp" inputmode="numeric" autocomplete="username" placeholder="رقم البصمة الوظيفية"><div class="err">أدخل رقم البصمة.</div></div>
+        <div class="field"><label for="pw">كلمة المرور</label><input id="pw" name="pw" type="password" autocomplete="current-password" placeholder="٦ أحرف على الأقل"><div class="err">كلمة المرور ٦ أحرف على الأقل.</div></div>
+        <button class="morph " type="button" data-state="idle" data-running="جارٍ الدخول" data-done="تم"><span class="label"><span class="txt">دخول</span></span><span class="spin" aria-hidden="true"><i></i></span><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></span></button>
+        <p class="flow-note" hidden style="font-size:.8rem;color:var(--ink-2);text-align:center;margin-top:10px"></p>
+      </form>
+      <div class="flow-foot"><button type="button" data-mode-toggle>أنشئ حسابًا جديدًا</button></div>
+    </div>
+  </div>
+</section>
+</main>
+<nav class="dock" aria-label="التنقل السريع"><div class="dock-in"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2h-4v-6h-4v6H6a2 2 0 0 1-2-2z"/></svg>الرئيسية</a><a href="amr-train.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg>البرامج</a><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>ملفي</a><a href="library.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>المكتبة</a><a href="verify.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11l2 2 4-4"/></svg>التحقق</a></div></nav>
+<footer>
+  <div class="wrap foot-in">
+    <span>أكاديمية المستشفى — مستشفى سيدي غازي النموذجي · <a href="https://sgh.web.app/">العودة لموقع المستشفى</a></span>
+    <span class="credit">الموقع من إعداد وتصميم دكتور عبد الرحمن نبيل الجندي · نسخة معاينة Moto Academy</span>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
