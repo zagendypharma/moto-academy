@@ -240,7 +240,9 @@ footer .credit{font-size:.8rem}
 /* ---------- desktop ---------- */
 
 @media (max-width:899px){
-  footer{padding-bottom:calc(28px + var(--dock-h) + env(safe-area-inset-bottom))}
+  body{padding-bottom:0}
+  main{min-height:calc(100vh - 110px)}
+  footer{padding-bottom:calc(28px + var(--dock-h) + 24px + env(safe-area-inset-bottom))}
   .sheet{position:fixed;top:calc(52px + env(safe-area-inset-top));inset-inline:12px;width:auto;max-width:none}
 }
 @media (min-width:900px){
